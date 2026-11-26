@@ -41,4 +41,5 @@ public class nodo {
     public void setSiguiente(nodo sig) {
         siguiente = sig;
     }
+    
 }

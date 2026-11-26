@@ -112,10 +112,10 @@ public class ListaEnlazadaJava {
 
     public int EliminarEnPosicion(int indice) {
         // elimminar valores dentro del caso
-        if (indice <= 0 || indice > tamano) {
+        if (indice < 0 || indice >= tamano) {
             throw new IndexOutOfBoundsException("Índice fuera de rango");
         }
-        if (indice == 1) {
+        if (indice == 0) {
             return eliminarInicio();
         } else {
             nodo aux = obtenerNodo(indice - 1);
@@ -143,5 +143,6 @@ public class ListaEnlazadaJava {
             }
             tamano++;                                                         //el tamaño aumnenta
         }
-
+    
+    
 }
